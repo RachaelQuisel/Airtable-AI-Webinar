@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "repository": "RachaelQuisel/Airtable-AI-Webinar",
+  "packages": [],
+  "skills": [
+    {
+      "path": "skills/airtable-base-check/SKILL.md",
+      "version": "1.0.1",
+      "sha256": "7a70f0806b41d0bc499b635d2d0eb8f680be3e833554e16c887a5863e238c3ac",
+      "source": "skills/airtable-base-check/SKILL.md",
+      "guide": "skills/airtable-base-check/README.md"
+    },
+    {
+      "path": "skills/airtable-capacity-studio/SKILL.md",
+      "version": "1.0.1",
+      "sha256": "160ed5e75591dd7da41900aff9f201368f33fa7571ea60b7abb29609405235af",
+      "source": "skills/airtable-capacity-studio/SKILL.md",
+      "guide": "skills/airtable-capacity-studio/README.md"
+    },
+    {
+      "path": "skills/airtable-experience-lab/SKILL.md",
+      "version": "1.0.1",
+      "sha256": "89740a77a17cf370d5f99ac9145b34b3578d1afbda67796bb7fd794193e28e63",
+      "source": "skills/airtable-experience-lab/SKILL.md",
+      "guide": "skills/airtable-experience-lab/README.md"
+    },
+    {
+      "path": "skills/airtable-momentum-studio/SKILL.md",
+      "version": "1.0.1",
+      "sha256": "628f6580596c15cb666130c335e2f4916888fb3bdf3906a5063cbd875e5d6ae3",
+      "source": "skills/airtable-momentum-studio/SKILL.md",
+      "guide": "skills/airtable-momentum-studio/README.md"
+    },
+    {
+      "path": "skills/airtable-omni-refiner/SKILL.md",
+      "version": "1.0.1",
+      "sha256": "09891f6ae00f8b516c89e89de5efdb36568c0eb689f10a14c3e1b92b9105ff3e",
+      "source": "skills/airtable-omni-refiner/SKILL.md",
+      "guide": "skills/airtable-omni-refiner/README.md"
+    },
+    {
+      "path": "skills/airtable-workflow-scout/SKILL.md",
+      "version": "1.0.1",
+      "sha256": "79fa7249eaf18435572d6804ebfb0f80018745a5555403ed267e3fc263557da1",
+      "source": "skills/airtable-workflow-scout/SKILL.md",
+      "guide": "skills/airtable-workflow-scout/README.md"
+    },
+    {
+      "path": "skills/omni-prompt/SKILL.md",
+      "version": "1.0.1",
+      "sha256": "1a9d4fe6096177ecabbeb594ec2d02433ba5722c4974d2c3ec5be80a5dca594d",
+      "source": "skills/omni-prompt/SKILL.md",
+      "guide": "skills/omni-prompt/README.md"
+    },
+    {
+      "path": "skills/voice-align/SKILL.md",
+      "version": "1.0.1",
+      "sha256": "05788fc2433390e6861c4e2ea70d9dcfbe987ab91285dcb7234513c54566c070",
+      "source": "skills/voice-align/SKILL.md",
+      "guide": "skills/voice-align/README.md"
+    }
+  ],
+  "copies": []
+}

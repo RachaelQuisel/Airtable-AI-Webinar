@@ -1,9 +1,23 @@
 ---
 name: airtable-omni-refiner
+version: 1.0.1
 description: Refine, debug, or extend existing Airtable Omni custom-interface source and guide its return to Airtable. Use when generated code or a reproducible interface bug is supplied, including a Studio handoff; use a Studio for initial design and prompting rather than triggering this skill on every mention of Omni.
 ---
 
 # Omni Refiner
+
+## Purpose in plain English
+
+This skill helps you improve existing Airtable interface code and guide its return to the live interface.
+
+## How to explain the result
+
+For a client-facing explanation, use ordinary words and the requested format. Explain unfamiliar abbreviations. Name what each number counts and explain its practical meaning. Keep internal identifiers out of the explanation. Keep necessary technical details in the working steps and technical references.
+
+## Following the process
+
+Use the process below. Preserve its conditions, commands, checks, and approval rules. Use information the user already supplied. Follow the existing questions or stopping rules when required information is missing.
+
 
 Improve the supplied interface source against the user's requested behavior. Works standalone or after Momentum Studio/Capacity Studio. Based on [Noam Say / Airmakers' original skill](https://github.com/noamsay/airtable-omni-refiner), with local compatibility and workflow revisions.
 

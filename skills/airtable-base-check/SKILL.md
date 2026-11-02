@@ -1,9 +1,23 @@
 ---
 name: airtable-base-check
+version: 1.0.1
 description: Audit the schema, data quality, and automation evidence relevant to an Airtable workflow. Use before a consequential build or to diagnose unreliable data; distinguishes observed findings from unavailable run history and does not authorize repairs.
 ---
 
 # Base Check
+
+## Purpose in plain English
+
+This skill helps you check the structure, information quality, and automation evidence behind an Airtable workflow.
+
+## How to explain the result
+
+For a client-facing explanation, use ordinary words and the requested format. Explain unfamiliar abbreviations. Name what each number counts and explain its practical meaning. Keep internal identifiers out of the explanation. Keep necessary technical details in the working steps and technical references.
+
+## Following the process
+
+Use the process below. Preserve its conditions, commands, checks, and approval rules. Use information the user already supplied. Follow the existing questions or stopping rules when required information is missing.
+
 
 Determine whether the data and workflow can support the requested experience. Scope the review to the business job; do not redesign an entire base because one interface needs a field.
 

@@ -1,15 +1,17 @@
-# Airtable Omni Refiner
+# Improve existing Airtable interface code and guide its return to the live interface
 
-Refine existing Omni-generated interface source and guide its return to Airtable. Works standalone or after Momentum Studio and Capacity Studio. The primary workflow is in [SKILL.md](SKILL.md); conditional SDK, field, interaction, testing, and source-return guidance lives in `reference/`.
+This skill helps you improve existing Airtable interface code and guide its return to the live interface.
 
-Install the complete folder in the personal skills directory of the intended host: `~/.codex/skills` for Codex or `~/.claude/skills` for Claude Code. Verify discovery in that host; filesystem installation is not proof of Claude.ai or Cowork availability. Follow the selected application's supported import process for other hosts.
+## What to share
 
-Supply actual source, the desired change, relevant schema/configuration, and the target location. The skill returns changed source plus evidence and the remaining return step. For the demo, preserve V2 and return the refined source to V3. A local build is not live installation.
+Describe the result you need and share the relevant files, notes, or examples you want this skill to use.
 
-The [examples](examples/README.md) are educational fixtures, not a claim about every Omni build or a deployed app. Runtime behavior still needs verification in the selected element.
+## How to start
 
-## Attribution
+Select this skill and describe your request. The assistant uses the information and tools available in that conversation.
 
-Adapted from [Noam Say / Airmakers](https://github.com/noamsay/airtable-omni-refiner). The original README attributed the skill to Noam Say and described it as MIT licensed. Local revisions reconcile SDK compatibility and the consulting/manual-demo workflow; no upstream publication is implied. See the [third-party notice](../../THIRD_PARTY_NOTICES.md) for the license scope and preserved attribution.
+## Detailed guidance
 
-`REFINEMENT-PLAN.md` records an earlier local pass and is historical, not the current API contract.
+The [working instructions](SKILL.md) describe the skill's steps, required tools, and limits.
+
+The [technical guide and examples](TECHNICAL-GUIDE.md) retain the earlier detailed documentation.

@@ -1,9 +1,23 @@
 ---
 name: airtable-capacity-studio
+version: 1.0.1
 description: Design interactive Airtable team workload and assignment interfaces and write copy-ready Omni prompts. Use for balancing work, previewing reassignment, and managing capacity; individual task motivation belongs in Momentum Studio and code refinement in Omni Refiner.
 ---
 
 # Capacity Studio
+
+## Purpose in plain English
+
+This skill helps you design an Airtable interface for understanding team workload and considering assignment changes.
+
+## How to explain the result
+
+For a client-facing explanation, use ordinary words and the requested format. Explain unfamiliar abbreviations. Name what each number counts and explain its practical meaning. Keep internal identifiers out of the explanation. Keep necessary technical details in the working steps and technical references.
+
+## Following the process
+
+Use the process below. Preserve its conditions, commands, checks, and approval rules. Use information the user already supplied. Follow the existing questions or stopping rules when required information is missing.
+
 
 Help a lead decide where work belongs and see what a change would do before saving it. The default output is a custom-interface design and prompt for manual use in Omni.
 

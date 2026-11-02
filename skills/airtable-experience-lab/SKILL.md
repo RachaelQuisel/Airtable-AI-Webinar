@@ -1,9 +1,23 @@
 ---
 name: airtable-experience-lab
+version: 1.0.1
 description: Review or test an Airtable interface against a real user task, including native/custom/refined comparisons. Use to assess interaction quality and persistence with Pass, Fail, or Not tested evidence; a design critique alone does not establish working behavior.
 ---
 
 # Experience Lab
+
+## Purpose in plain English
+
+This skill helps you test an Airtable interface against a real user task and check whether its actions produce the intended result.
+
+## How to explain the result
+
+For a client-facing explanation, use ordinary words and the requested format. Explain unfamiliar abbreviations. Name what each number counts and explain its practical meaning. Keep internal identifiers out of the explanation. Keep necessary technical details in the working steps and technical references.
+
+## Following the process
+
+Use the process below. Preserve its conditions, commands, checks, and approval rules. Use information the user already supplied. Follow the existing questions or stopping rules when required information is missing.
+
 
 Determine whether the interface helps someone finish the intended work. Make the next correction clear and distinguish attractive design from reliable behavior.
 
